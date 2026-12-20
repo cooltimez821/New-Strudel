@@ -1,0 +1,6 @@
+{
+  "name": "Learn Strudel",
+  "description": "Interactive live-coding music tutorial and offline Strudel pattern playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

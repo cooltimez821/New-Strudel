@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Learn Strudel</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_build">Build</string>
+    <string name="nav_cookbook">Cookbook</string>
+    <string name="nav_repl">REPL</string>
+    <string name="hero_title">Learn Strudel</string>
+    <string name="hero_subtitle">Interactive live-coding music tutorial and offline beat playground</string>
+    <string name="try_it_title">Try Your First Beat</string>
+    <string name="try_it_subtitle">Tap Play to synthesize this 4-step pattern right on your device, or open it in the Live REPL.</string>
+    <string name="action_play">Play</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_try_in_repl">Open in REPL</string>
+    <string name="action_open_strudel_web">Open strudel.cc</string>
+    <string name="repl_title">Live REPL</string>
+    <string name="repl_subtitle">Write Strudel drum patterns, tweak BPM, and hear them loop instantly</string>
+    <string name="repl_editor_hint">sound("bd hh sd hh")</string>
+    <string name="repl_quick_examples">Quick Presets</string>
+    <string name="repl_visualizer">Step Sequencer</string>
+    <string name="build_title">Build a Drum Track</string>
+    <string name="build_subtitle">Go from a single kick drum to a layered, groovy rhythm in 10 steps</string>
+    <string name="cookbook_title">Pattern Cookbook</string>
+    <string name="cookbook_subtitle">20 proven drum patterns and 10 guided practice challenges</string>
+    <string name="tab_patterns">Patterns</string>
+    <string name="tab_challenges">Challenges</string>
+    <string name="cd_play_pattern">Play pattern</string>
+    <string name="cd_stop_pattern">Stop pattern</string>
+    <string name="cd_copy_code">Copy pattern code</string>
+    <string name="cd_load_repl">Load pattern into Live REPL</string>
+    <string name="cd_hero_banner">Digital drum sequencer and glowing rhythm waveform illustration</string>
+    <string name="cd_toggle_hint">Toggle hint</string>
+    <string name="cd_mark_done">Mark step complete</string>
+</resources>
